@@ -3,6 +3,7 @@
 > Trabalho final prático desenvolvido para a disciplina de **Engenharia de Software** (Atividade A3).
 
 ---
+🔗 **Protótipo Interativo:** [Acessar Protótipo Bibliotech](https://sites.google.com/view/bibliotech-prottipo-interativo/full-page-embed)
 
 ## 📌 Sobre o Projeto
 O **Sistema de Acervo e Leitura Digital** é uma plataforma desenvolvida para centralizar a gestão, organização e consumo de conteúdos literários diversificados em um único ambiente. A aplicação abrange desde obras acadêmicas até HQs e mangás, oferecendo suporte para leitura síncrona diretamente no navegador (online) e downloads seguros para leitura offline em dispositivos móveis ou computadores.
